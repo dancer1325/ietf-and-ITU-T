@@ -2,9 +2,25 @@
 
 Auto-generated index of IETF and ITU-T documentation.
 
-Last updated: 2026-11-09 05:01:46 UTC
+Last updated: 2026-11-23 06:14:06 UTC
 
 ## IETF RFCs
+
+- [`rfc10001`](ietf/rfc10001.md)
+  - **Title:** RFC10001
+  - **Source:** https://www.rfc-editor.org/rfc/rfc10001.txt
+
+- [`rfc10002`](ietf/rfc10002.md)
+  - **Title:** RFC10002
+  - **Source:** https://www.rfc-editor.org/rfc/rfc10002.txt
+
+- [`rfc10003`](ietf/rfc10003.md)
+  - **Title:** RFC10003
+  - **Source:** https://www.rfc-editor.org/rfc/rfc10003.txt
+
+- [`rfc10004`](ietf/rfc10004.md)
+  - **Title:** RFC10004
+  - **Source:** https://www.rfc-editor.org/rfc/rfc10004.txt
 
 - [`rfc9827`](ietf/rfc9827.md)
   - **Title:** RFC9827
@@ -561,6 +577,30 @@ Last updated: 2026-11-09 05:01:46 UTC
 - [`rfc9993`](ietf/rfc9993.md)
   - **Title:** RFC9993
   - **Source:** https://www.rfc-editor.org/rfc/rfc9993.txt
+
+- [`rfc9994`](ietf/rfc9994.md)
+  - **Title:** RFC9994
+  - **Source:** https://www.rfc-editor.org/rfc/rfc9994.txt
+
+- [`rfc9995`](ietf/rfc9995.md)
+  - **Title:** RFC9995
+  - **Source:** https://www.rfc-editor.org/rfc/rfc9995.txt
+
+- [`rfc9996`](ietf/rfc9996.md)
+  - **Title:** RFC9996
+  - **Source:** https://www.rfc-editor.org/rfc/rfc9996.txt
+
+- [`rfc9997`](ietf/rfc9997.md)
+  - **Title:** RFC9997
+  - **Source:** https://www.rfc-editor.org/rfc/rfc9997.txt
+
+- [`rfc9998`](ietf/rfc9998.md)
+  - **Title:** RFC9998
+  - **Source:** https://www.rfc-editor.org/rfc/rfc9998.txt
+
+- [`rfc9999`](ietf/rfc9999.md)
+  - **Title:** RFC9999
+  - **Source:** https://www.rfc-editor.org/rfc/rfc9999.txt
 
 ## ITU-T Recommendations
 
