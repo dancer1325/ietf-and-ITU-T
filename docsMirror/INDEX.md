@@ -2,7 +2,7 @@
 
 Auto-generated index of IETF and ITU-T documentation.
 
-Last updated: 2026-11-23 06:14:06 UTC
+Last updated: 2026-11-30 06:44:07 UTC
 
 ## IETF RFCs
 
@@ -21,6 +21,18 @@ Last updated: 2026-11-23 06:14:06 UTC
 - [`rfc10004`](ietf/rfc10004.md)
   - **Title:** RFC10004
   - **Source:** https://www.rfc-editor.org/rfc/rfc10004.txt
+
+- [`rfc10005`](ietf/rfc10005.md)
+  - **Title:** ISSN: 2070-1721                                                      HPE
+  - **Source:** https://www.rfc-editor.org/rfc/rfc10005.txt
+
+- [`rfc10006`](ietf/rfc10006.md)
+  - **Title:** RFC10006
+  - **Source:** https://www.rfc-editor.org/rfc/rfc10006.txt
+
+- [`rfc10007`](ietf/rfc10007.md)
+  - **Title:** RFC10007
+  - **Source:** https://www.rfc-editor.org/rfc/rfc10007.txt
 
 - [`rfc9827`](ietf/rfc9827.md)
   - **Title:** RFC9827
