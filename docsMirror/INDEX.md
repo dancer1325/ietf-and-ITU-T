@@ -2,7 +2,7 @@
 
 Auto-generated index of IETF and ITU-T documentation.
 
-Last updated: 2026-11-30 06:44:07 UTC
+Last updated: 2026-12-07 06:44:35 UTC
 
 ## IETF RFCs
 
@@ -33,6 +33,34 @@ Last updated: 2026-11-30 06:44:07 UTC
 - [`rfc10007`](ietf/rfc10007.md)
   - **Title:** RFC10007
   - **Source:** https://www.rfc-editor.org/rfc/rfc10007.txt
+
+- [`rfc10008`](ietf/rfc10008.md)
+  - **Title:** RFC10008
+  - **Source:** https://www.rfc-editor.org/rfc/rfc10008.txt
+
+- [`rfc10013`](ietf/rfc10013.md)
+  - **Title:** RFC10013
+  - **Source:** https://www.rfc-editor.org/rfc/rfc10013.txt
+
+- [`rfc10014`](ietf/rfc10014.md)
+  - **Title:** RFC10014
+  - **Source:** https://www.rfc-editor.org/rfc/rfc10014.txt
+
+- [`rfc10015`](ietf/rfc10015.md)
+  - **Title:** RFC10015
+  - **Source:** https://www.rfc-editor.org/rfc/rfc10015.txt
+
+- [`rfc10016`](ietf/rfc10016.md)
+  - **Title:** RFC10016
+  - **Source:** https://www.rfc-editor.org/rfc/rfc10016.txt
+
+- [`rfc10017`](ietf/rfc10017.md)
+  - **Title:** RFC10017
+  - **Source:** https://www.rfc-editor.org/rfc/rfc10017.txt
+
+- [`rfc10018`](ietf/rfc10018.md)
+  - **Title:** RFC10018
+  - **Source:** https://www.rfc-editor.org/rfc/rfc10018.txt
 
 - [`rfc9827`](ietf/rfc9827.md)
   - **Title:** RFC9827
