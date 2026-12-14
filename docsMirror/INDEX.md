@@ -2,7 +2,7 @@
 
 Auto-generated index of IETF and ITU-T documentation.
 
-Last updated: 2026-12-07 06:44:35 UTC
+Last updated: 2026-12-14 12:53:36 UTC
 
 ## IETF RFCs
 
@@ -61,6 +61,14 @@ Last updated: 2026-12-07 06:44:35 UTC
 - [`rfc10018`](ietf/rfc10018.md)
   - **Title:** RFC10018
   - **Source:** https://www.rfc-editor.org/rfc/rfc10018.txt
+
+- [`rfc10019`](ietf/rfc10019.md)
+  - **Title:** RFC10019
+  - **Source:** https://www.rfc-editor.org/rfc/rfc10019.txt
+
+- [`rfc10020`](ietf/rfc10020.md)
+  - **Title:** RFC10020
+  - **Source:** https://www.rfc-editor.org/rfc/rfc10020.txt
 
 - [`rfc9827`](ietf/rfc9827.md)
   - **Title:** RFC9827
