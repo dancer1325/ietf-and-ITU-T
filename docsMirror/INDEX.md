@@ -2,7 +2,7 @@
 
 Auto-generated index of IETF and ITU-T documentation.
 
-Last updated: 2026-12-14 12:53:36 UTC
+Last updated: 2026-12-21 04:27:09 UTC
 
 ## IETF RFCs
 
@@ -69,6 +69,22 @@ Last updated: 2026-12-14 12:53:36 UTC
 - [`rfc10020`](ietf/rfc10020.md)
   - **Title:** RFC10020
   - **Source:** https://www.rfc-editor.org/rfc/rfc10020.txt
+
+- [`rfc10021`](ietf/rfc10021.md)
+  - **Title:** RFC10021
+  - **Source:** https://www.rfc-editor.org/rfc/rfc10021.txt
+
+- [`rfc10022`](ietf/rfc10022.md)
+  - **Title:** RFC10022
+  - **Source:** https://www.rfc-editor.org/rfc/rfc10022.txt
+
+- [`rfc10023`](ietf/rfc10023.md)
+  - **Title:** RFC10023
+  - **Source:** https://www.rfc-editor.org/rfc/rfc10023.txt
+
+- [`rfc10024`](ietf/rfc10024.md)
+  - **Title:** ISSN: 2070-1721                                                      AWS
+  - **Source:** https://www.rfc-editor.org/rfc/rfc10024.txt
 
 - [`rfc9827`](ietf/rfc9827.md)
   - **Title:** RFC9827
